@@ -1,53 +1,314 @@
+
 <!DOCTYPE html>
 <html lang="es">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
     <meta name="description" content="XUSASTERZ GAME STUDIO - Independent Game Development Studio.">
+
+    <meta name="theme-color" content="#080d18">
+
     <title>XUSASTERZ GAME STUDIO</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            background: #080d18;
+            color: #e8efff;
+            line-height: 1.7;
+        }
+
+        a {
+            color: inherit;
+            text-decoration: none;
+        }
+
+        header {
+            min-height: 90px;
+            padding: 20px 8%;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            border-bottom: 1px solid #17243a;
+            background: #0b1220;
+        }
+
+        .logo {
+            font-size: 24px;
+            font-weight: 900;
+            letter-spacing: 3px;
+            color: #ffffff;
+        }
+
+        .logo span {
+            color: #168cff;
+        }
+
+        nav {
+            display: flex;
+            gap: 30px;
+        }
+
+        nav a {
+            color: #aab8d0;
+            font-size: 14px;
+            transition: color 0.3s;
+        }
+
+        nav a:hover {
+            color: #168cff;
+        }
+
+        .hero {
+            min-height: 560px;
+            padding: 100px 20px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            background:
+                radial-gradient(ellipse at center, #10264a 0%, #080d18 65%);
+        }
+
+        .hero h1 {
+            font-size: clamp(42px, 8vw, 82px);
+            font-weight: 900;
+            letter-spacing: 8px;
+            color: #ffffff;
+            text-shadow: 0 0 30px #168cff55;
+        }
+
+        .hero h1 span {
+            color: #168cff;
+        }
+
+        .hero h2 {
+            margin-top: 5px;
+            font-size: 19px;
+            letter-spacing: 10px;
+            color: #168cff;
+        }
+
+        .hero p {
+            margin-top: 20px;
+            color: #9cacc5;
+            letter-spacing: 2px;
+            font-size: 13px;
+        }
+
+        .hero-line {
+            width: 90px;
+            height: 3px;
+            margin-top: 35px;
+            background: #168cff;
+            box-shadow: 0 0 15px #168cff;
+        }
+
+        .section {
+            padding: 85px 10%;
+            max-width: 1200px;
+            margin: auto;
+        }
+
+        .section-title {
+            margin-bottom: 35px;
+            font-size: 30px;
+            color: #ffffff;
+        }
+
+        .section-title span {
+            color: #168cff;
+        }
+
+        .section p {
+            color: #aab8d0;
+            max-width: 750px;
+        }
+
+        .game-card {
+            margin-top: 25px;
+            padding: 30px;
+            border: 1px solid #203653;
+            border-radius: 12px;
+            background: linear-gradient(135deg, #101c30, #0b1220);
+            transition: border-color 0.3s, transform 0.3s;
+        }
+
+        .game-card:hover {
+            border-color: #168cff;
+            transform: translateY(-4px);
+        }
+
+        .game-card h3 {
+            font-size: 23px;
+            color: #ffffff;
+            margin-bottom: 10px;
+        }
+
+        .status {
+            display: inline-block;
+            margin-top: 18px;
+            padding: 5px 13px;
+            border: 1px solid #168cff;
+            border-radius: 30px;
+            color: #168cff;
+            font-size: 12px;
+            letter-spacing: 1px;
+        }
+
+        .contact-box {
+            padding: 30px;
+            border-left: 3px solid #168cff;
+            background: #101a2b;
+        }
+
+        .contact-box a {
+            color: #168cff;
+        }
+
+        footer {
+            padding: 30px 15px;
+            text-align: center;
+            border-top: 1px solid #17243a;
+            background: #060a12;
+            color: #71819b;
+            font-size: 13px;
+        }
+
+        @media (max-width: 650px) {
+            header {
+                flex-direction: column;
+                gap: 18px;
+            }
+
+            nav {
+                flex-wrap: wrap;
+                justify-content: center;
+                gap: 18px;
+            }
+
+            .hero {
+                min-height: 460px;
+            }
+
+            .hero h1 {
+                letter-spacing: 4px;
+            }
+
+            .hero h2 {
+                font-size: 14px;
+                letter-spacing: 6px;
+            }
+
+            .section {
+                padding: 65px 7%;
+            }
+        }
+    </style>
 </head>
+
 <body>
 
     <header>
-        <h1>XUSASTERZ</h1>
-        <p>GAME STUDIO</p>
-        <p>Independent Game Development Studio</p>
+        <a href="#inicio" class="logo">XUSASTERZ<span>.</span></a>
+
+        <nav>
+            <a href="#inicio">Inicio</a>
+            <a href="#estudio">Estudio</a>
+            <a href="#juegos">Juegos</a>
+            <a href="#privacidad">Privacidad</a>
+            <a href="#contacto">Contacto</a>
+        </nav>
     </header>
 
     <main>
-        <section id="inicio">
-            <h2>Bienvenido a XUSASTERZ</h2>
+
+        <section class="hero" id="inicio">
+            <h1>XUSASTERZ</h1>
+            <h2>GAME STUDIO</h2>
+            <p>INDEPENDENT GAME DEVELOPMENT STUDIO</p>
+            <div class="hero-line"></div>
+        </section>
+
+        <section class="section" id="estudio">
+            <h2 class="section-title">Bienvenido a <span>XUSASTERZ</span></h2>
+
             <p>
                 Somos un estudio independiente de desarrollo de videojuegos.
-                Creamos experiencias interactivas para jugadores de todo el mundo.
+                Creamos experiencias interactivas para jugadores de todo el mundo,
+                con pasión por la creatividad, la tecnología y el entretenimiento.
             </p>
         </section>
 
-        <section id="juegos">
-            <h2>Nuestros juegos</h2>
-            <h3>Rogue Soldier Outrun</h3>
-            <p>Próximamente encontrarás aquí información sobre nuestro juego.</p>
+        <section class="section" id="juegos">
+            <h2 class="section-title">Nuestros <span>juegos</span></h2>
+
+            <div class="game-card">
+                <h3>Rogue Soldier Outrun</h3>
+
+                <p>
+                    Prepárate para una experiencia de acción y supervivencia
+                    en este shooter de perspectiva superior.
+                </p>
+
+                <span class="status">PRÓXIMAMENTE</span>
+            </div>
         </section>
 
-        <section id="privacidad">
-            <h2>Privacidad</h2>
+        <section class="section" id="privacidad">
+            <h2 class="section-title">Políticas de <span>privacidad</span></h2>
+
             <p>
-                Consulta las políticas de privacidad de nuestros videojuegos.
+                La privacidad de nuestros jugadores es importante.
+                Aquí encontrarás las políticas de privacidad correspondientes
+                a nuestros videojuegos.
             </p>
-            <p>Rogue Soldier Outrun: Próximamente.</p>
+
+            <div class="game-card">
+                <h3>Rogue Soldier Outrun</h3>
+
+                <p>
+                    La política de privacidad estará disponible próximamente.
+                </p>
+
+                <span class="status">EN PREPARACIÓN</span>
+            </div>
         </section>
 
-        <section id="contacto">
-            <h2>Contacto</h2>
-            <p>
-                Correo electrónico:
-                <a href="mailto:xusasterz@gmail.com">xusasterz@gmail.com</a>
-            </p>
+        <section class="section" id="contacto">
+            <h2 class="section-title">Contacto</h2>
+
+            <div class="contact-box">
+                <p>
+                    Para consultas relacionadas con XUSASTERZ GAME STUDIO,
+                    puedes comunicarte con nosotros mediante correo electrónico.
+                </p>
+
+                <p style="margin-top: 15px;">
+                    Correo:
+                    <a href="mailto:xusasterz@gmail.com">
+                        xusasterz@gmail.com
+                    </a>
+                </p>
+            </div>
         </section>
+
     </main>
 
     <footer>
-        <p>&copy; 2026 XUSASTERZ GAME STUDIO. Todos los derechos reservados.</p>
+        <p>© 2026 XUSASTERZ GAME STUDIO. Todos los derechos reservados.</p>
     </footer>
 
 </body>
